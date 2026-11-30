@@ -16,7 +16,9 @@ La navegación se basa en un layout de tres pestañas, y las peticiones a TMDB s
 ### Créditos
 
 Datos e imágenes de películas proporcionados por TMDB API.
+
 Basado en el starter de Ionic Framework.
+
 Autor: Bernardo Palacios Caballero y Rodrigo Robledo Ordoñez.
   
 ## 🛠️ Tecnologías y dependencias  
