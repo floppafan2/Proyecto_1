@@ -12,6 +12,12 @@ La app permite:
 - Guardar favoritos organizados por género, persistidos con Ionic Storage.  
   
 La navegación se basa en un layout de tres pestañas, y las peticiones a TMDB se centralizan en `MoviesService`, que añade automáticamente `api_key` e idioma español a cada query.  
+
+### Créditos
+
+Datos e imágenes de películas proporcionados por TMDB API.
+Basado en el starter de Ionic Framework.
+Autor: Bernardo Palacios Caballero y Rodrigo Robledo Ordoñez.
   
 ## 🛠️ Tecnologías y dependencias  
   
@@ -40,26 +46,21 @@ Dependencias destacadas:
 ### Pasos  
   
 ```bash  
-# 1. Clonar el repositorio  [header-1](#header-1)
+# 1. Clonar el repositorio
 git clone <url-del-repo>  
 cd peliculasApp  
   
-# 2. Instalar dependencias  [header-2](#header-2)
+# 2. Instalar dependencias
 npm install  
   
-# 3. Ejecutar en el navegador  [header-3](#header-3)
+# 3. Ejecutar en el navegador
 npm start        # equivale a: ng serve / ionic serve
 Compilar para Android
 npm run build  
 npx cap sync android  
 npx cap open android   # abre el proyecto en Android Studio
-Otros scripts
+
+# 4. Otros scripts
 npm test     # tests unitarios (Karma/Jasmine)  
 npm run lint # linting con ESLint  
 npm run e2e  # tests e2e (Protractor)
-Créditos
-Datos e imágenes de películas proporcionados por TMDB API.
-Basado en el starter de Ionic Framework.
-Autor: Bernardo Palacios Caballero y Rodrigo Robledo Ordoñez.
-  
----  
